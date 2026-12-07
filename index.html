@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Варіант 4 — Персонажі Rick and Morty</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <p class="badge">Варіант 4 · Rick and Morty API</p>
+      <h1>Персонажі Rick and Morty</h1>
+      <p class="subtitle">Пошук персонажів за ім’ям і збереження улюблених у браузері</p>
+    </header>
+
+    <section class="search-panel" aria-label="Пошук персонажів">
+      <form id="search-form" class="search-form">
+        <label for="q" class="sr-only">Ім’я персонажа</label>
+        <input
+          id="q"
+          name="q"
+          type="text"
+          placeholder="Наприклад: rick, morty, summer..."
+          required
+        />
+        <button type="submit" id="submit-btn">Знайти</button>
+      </form>
+
+      <div id="status" class="status" role="status" aria-live="polite"></div>
+      <div id="retry-wrap" class="retry-wrap hidden">
+        <button type="button" id="retry-btn" class="secondary-btn">Ще раз</button>
+      </div>
+    </section>
+
+    <section class="content-grid">
+      <section aria-labelledby="results-heading">
+        <div class="section-head">
+          <h2 id="results-heading">Результати пошуку</h2>
+        </div>
+        <div id="results" class="cards-grid"></div>
+      </section>
+
+      <aside class="favorites-box" aria-labelledby="saved-heading">
+        <div class="section-head">
+          <h2 id="saved-heading">Улюблене</h2>
+          <span id="saved-count" class="count-pill">0</span>
+        </div>
+        <div id="saved" class="saved-list"></div>
+      </aside>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
